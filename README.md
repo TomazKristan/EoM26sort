@@ -13,7 +13,7 @@ input to the best specialist available:
 | 5 | general case | pdqsort-class comparison sort | O(n log n), worst-case guaranteed |
 
 The general-case core grew from **artsort**, a quicksort produced around
-2005 by **Critticall**, a digital-evolution tool by **Tomaž Kristan**. The
+2005 by **Critticall**, a digital-evolution tool by **Kristans**. The
 original artsort is a Hoare-style median-of-three quicksort with
 smaller-first stacking and an insertion-sort tail — competitive with
 `std::sort` already. Layered onto it are five techniques from
